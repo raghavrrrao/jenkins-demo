@@ -1,7 +1,7 @@
-FROM python:3.11-slim
+FROM openjdk:17
 
-COPY . /app
+COPY Hello.java .
 
-WORKDIR /app
+RUN javac Hello.java
 
-CMD ["python","app.py"]
+CMD ["java","Hello"]
